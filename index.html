@@ -1,0 +1,202 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: white;
+        }
+
+        /* Navigation */
+        nav {
+            background: #1f2937;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Home */
+        #home {
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .home-content h1 {
+            font-size: 50px;
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .home-content p {
+            font-size: 20px;
+            color: #d1d5db;
+        }
+
+        /* Sections */
+        section {
+            padding: 70px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 35px;
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        /* About */
+        .about {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+            color: #d1d5db;
+        }
+
+        /* Favorites */
+        .favorites {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #1f2937;
+            width: 280px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card .icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #d1d5db;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        footer {
+            background: #1f2937;
+            text-align: center;
+            padding: 20px;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>My Personal Website</h2>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#favorites">Favorites</a>
+    </nav>
+
+    <!-- Home -->
+    <section id="home">
+        <div class="home-content">
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <div class="about">
+            <p>
+                My three favorite activities are singing, gaming, and watching
+                anime. Singing allows me to express myself, gaming gives me
+                excitement and entertainment, while anime helps me relax and
+                enjoy different stories and characters.
+            </p>
+        </div>
+    </section>
+
+    <!-- Favorites -->
+    <section id="favorites">
+        <h2>My Favorites</h2>
+
+        <div class="favorites">
+            <div class="card">
+                <div class="icon">🎤</div>
+                <h3>1. Singing</h3>
+                <p>
+                    Singing is my favorite hobby. I enjoy listening to music
+                    and singing songs whenever I have free time.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎮</div>
+                <h3>2. Gaming</h3>
+                <p>
+                    I enjoy playing games because they are fun, exciting,
+                    and a great way to spend time with friends.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🍿</div>
+                <h3>3. Watching Anime</h3>
+                <p>
+                    I love watching anime because of the interesting stories,
+                    characters, action, and different worlds.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+</html>
